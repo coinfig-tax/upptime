@@ -4,18 +4,20 @@
     "url": "https://api.coinfig.tax/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.coinfig.tax.ico",
     "slug": "coinfig-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 1207,
-    "timeDay": 1249,
+    "timeDay": 1245,
     "timeWeek": 1087,
     "timeMonth": 1241,
     "timeYear": 1207,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-05": 5
+    }
   },
   {
     "name": "Coinfig App",
