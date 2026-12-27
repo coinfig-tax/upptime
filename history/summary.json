@@ -4,19 +4,19 @@
     "url": "https://api.coinfig.tax/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.coinfig.tax.ico",
     "slug": "coinfig-api",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 1185,
-    "timeDay": 1065,
-    "timeWeek": 1074,
+    "timeDay": 1070,
+    "timeWeek": 1075,
     "timeMonth": 1069,
     "timeYear": 1185,
     "dailyMinutesDown": {
-      "2026-12-27": 0
+      "2026-12-27": 5
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://coinfig.tax",
     "icon": "https://icons.duckduckgo.com/ip3/coinfig.tax.ico",
     "slug": "coinfig-app",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 374,
-    "timeDay": 353,
+    "timeDay": 356,
     "timeWeek": 339,
-    "timeMonth": 340,
+    "timeMonth": 341,
     "timeYear": 374,
     "dailyMinutesDown": {
-      "2026-12-27": 1
+      "2026-12-27": 5
     }
   }
 ]
